@@ -1,1 +1,6 @@
-Welcome to the my_first_repo wiki!
+Lektion nr 1
+Vad jag gjorde idag
+
+Vad ska jag göra nästa gång
+
+
