@@ -38,4 +38,19 @@ Hur man länkar in från en html sida till en annan
 
 ## Vad ska du göra nästa gång
 
-Jag ska fixa mina andra html sidor
+Jag ska fixa mina andra html sidor¨
+
+# 2018-03-02
+
+## Vad har jag gjort idag
+
+Lagt in några extra html sidor så att man kan boka en resa. Jag har även gjort färdig bokade resor hemsidan. Därmed är jag klar med själva hemsidan
+
+## Vad har du lärt dig/Vad var svårt
+
+Jag har egentligen inte lärt mig mycket nytt eller stött på några problem. Jag har mest skapat nya html sidor och fixat iordning design på dem osv.
+
+## Vad ska du göra nästa gång
+
+Jag ska anpassa sidan för synskadade och mobiler.
+
