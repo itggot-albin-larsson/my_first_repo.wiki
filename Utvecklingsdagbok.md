@@ -54,3 +54,16 @@ Jag har egentligen inte lärt mig mycket nytt eller stött på några problem. J
 
 Jag ska anpassa sidan för synskadade och mobiler.
 
+# 2018-03-16
+
+## Vad har jag gjort idag
+
+Fixat lager och justeringslager på min logo, försökt fixa stasis och försökt det fungera med mobilanpassning
+
+## Vad har du lärt dig/Vad var svårt
+
+Hur man använder justeringslager i photoshop och hur stasis fungerar.
+
+## Vad ska du göra nästa gång
+
+Göra klart mobilanpassning.
