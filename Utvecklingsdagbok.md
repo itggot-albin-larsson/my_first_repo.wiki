@@ -67,3 +67,17 @@ Hur man använder justeringslager i photoshop och hur stasis fungerar.
 ## Vad ska du göra nästa gång
 
 Göra klart mobilanpassning.
+
+# 2018-04-27
+
+## Vad har jag gjort idag
+
+Blivit i stort sett helt klart med min skiss med grid system osv. Smått påbörjat att skriva kod för hemsidan
+
+## Vad har du lärt dig/Vad var svårt
+
+Inget har egentligen varit svårt utan bara tagit lång tid
+
+## Vad ska du göra nästa gång
+
+Fortsätta koden på min hemsida och möjligtvis sitta med photoshop för bilder till min hemsida.
