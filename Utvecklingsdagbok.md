@@ -80,4 +80,16 @@ Inget har egentligen varit svårt utan bara tagit lång tid
 
 ## Vad ska du göra nästa gång
 
-Fortsätta koden på min hemsida och möjligtvis sitta med photoshop för bilder till min hemsida.
+# 2018-05-18
+
+## Vad har jag gjort idag
+
+Börjat fullt med programmera koden för hemsidan. Exempelvis gjort gridsystem med mera.
+
+## Vad har du lärt dig/Vad var svårt
+
+Jag har inte lärt mig jättemycket eftersom jag mest gör saker jag gjort innan just nu vid starten av hemsidan fortfarande och bara precis kommit igång.
+
+## Vad ska du göra nästa gång
+
+Fortsätta koda och göra framsteg i hemsidans design. Möjligtvis göra lite med photoshop och bilder som ska in i hemsidan.
